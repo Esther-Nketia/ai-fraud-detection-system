@@ -122,3 +122,62 @@ This project is an academic prototype intended for educational and research purp
 
 ### Model Performance
 ![Model Performance](screenshots/model-performance.png)
+
+
+
+## Installation and Setup
+
+### Prerequisites
+
+- Python 3
+- Node.js and npm
+- Git
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Esther-Nketia/ai-fraud-detection-system.git
+cd ai-fraud-detection-system
+```
+
+### 2. Set Up the Python Environment
+
+```bash
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+### 3. Generate the Dataset and Train the Model
+
+```bash
+python generate_synthetic_data.py
+python train_model.py
+```
+
+### 4. Start the Backend
+
+```bash
+python backend/app.py
+```
+
+Backend: http://localhost:5000
+
+### 5. Start the Frontend
+
+Open a separate terminal and run:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Frontend: http://localhost:3000
+
+## Project Disclaimer
+
+This application was developed for academic and educational
+purposes using synthetic financial transaction data.
+It is not intended for production financial fraud detection
+without further security testing and real-world validation.
