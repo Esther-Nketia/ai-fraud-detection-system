@@ -103,3 +103,22 @@ Contributor: Esther Nketia
 ## Disclaimer
 
 This project is an academic prototype intended for educational and research purposes. It is not a production-ready financial fraud detection system.
+
+
+
+## Application Screenshots
+
+### Dashboard Overview
+![Dashboard](screenshots/dashboardOverview.png)
+
+### Legitimate Transaction
+![Legitimate Transaction](screenshots/legitimate.png)
+
+### Fraud Detection
+![Fraud Detection](screenshots/fraud-detected.png)
+
+### Batch Transaction Analysis
+![Batch Analysis](screenshots/batch-analysis.png)
+
+### Model Performance
+![Model Performance](screenshots/model-performance.png)
