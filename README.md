@@ -12,7 +12,7 @@ Developed as a collaborative academic project at Graphic Era University, India.
 ## Key Features
 
 - Individual transaction fraud prediction
-- Batch transaction analysis through CSV uploads
+- Batch transaction analysis through JSON uploads
 - Interactive analytics dashboard
 - Fraud probability and risk assessment
 - Transaction statistics and visualisations
